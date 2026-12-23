@@ -101,4 +101,4 @@ if st.button("Submit my answers"):
         st.write("Your answers have been submitted.")
 
     except Exception as e:
-        st.error(f"Could not save your answers: {e}")
+st.exception(e)
